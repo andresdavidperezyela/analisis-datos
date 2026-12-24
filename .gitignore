@@ -1,0 +1,6 @@
+datos/
+modelos/
+*.rds
+.RData
+.Rhistory
+*.xlsx
